@@ -1,0 +1,22 @@
+# Django
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+media/
+staticfiles/
+
+# Node/React/Next
+node_modules/
+.next/
+dist/
+.turbo/
+out/
+coverage/
+
+# OS / IDE / env
+.DS_Store
+Thumbs.db
+.env
+.env.local
